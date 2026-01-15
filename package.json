@@ -1,0 +1,23 @@
+{
+  "name": "tokens-studio-transformer",
+  "version": "1.0.0",
+  "description": "A tool to transform Tokens Studio ZIP exports into flattened JSON themes using Style Dictionary",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "node index.js"
+  },
+  "keywords": [
+    "tokens-studio",
+    "style-dictionary",
+    "design-tokens"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@tokens-studio/sd-transforms": "^2.0.3",
+    "adm-zip": "^0.5.16",
+    "fs-extra": "^11.3.3",
+    "style-dictionary": "^5.1.3"
+  }
+}
